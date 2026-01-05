@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Generated files
+public/
+db.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Package lock (optional - remove if you want to track it)
+# package-lock.json
+
